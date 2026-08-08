@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Dinesh E-Commerce Service</title>
+  <desc id="desc">A modern shopping cart and D logo for Dinesh E-Commerce Service.</desc>
+
+  <rect width="800" height="800" fill="#ffffff"/>
+
+  <!-- Shopping bag -->
+  <path d="M430 105 C430 70 455 48 490 48 C525 48 550 70 550 105"
+        fill="none" stroke="#ff6b00" stroke-width="16" stroke-linecap="round"/>
+  <path d="M390 105 Q510 88 620 120 L640 230 Q565 205 485 205 L405 185 Z"
+        fill="#ff6b00"/>
+
+  <!-- Stylized D -->
+  <path d="M180 160 H410
+           C535 160 620 250 620 375
+           C620 500 535 590 410 590
+           H180
+           L225 520
+           H395
+           C465 520 510 465 510 375
+           C510 285 465 230 395 230
+           H180 Z"
+        fill="#10245b"/>
+
+  <!-- Shopping cart -->
+  <path d="M95 205 H145 L175 300 H425
+           C442 300 452 316 445 332
+           L420 390
+           C415 402 405 410 391 410
+           H215
+           L225 445 H395"
+        fill="none" stroke="#7b2cbf" stroke-width="25"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M190 300 H425 L400 365 H208 Z" fill="#7b2cbf"/>
+  <rect x="240" y="320" width="125" height="12" rx="6" fill="#ffffff"/>
+  <rect x="255" y="348" width="100" height="12" rx="6" fill="#ffffff"/>
+
+  <!-- Cart wheels -->
+  <circle cx="225" cy="445" r="22" fill="#ffffff" stroke="#10245b" stroke-width="10"/>
+  <circle cx="395" cy="445" r="22" fill="#ffffff" stroke="#10245b" stroke-width="10"/>
+
+  <!-- Motion lines -->
+  <path d="M65 265 H135 M45 305 H125 M65 345 H135"
+        stroke="#7b2cbf" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Brand -->
+  <text x="400" y="665" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="76" font-weight="700" letter-spacing="12"
+        fill="#10245b">DINESH</text>
+
+  <line x1="70" y1="710" x2="155" y2="710" stroke="#ff6b00" stroke-width="7"/>
+  <text x="400" y="725" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="28" font-weight="600" letter-spacing="4"
+        fill="#7b2cbf">E-COMMERCE SERVICE</text>
+  <line x1="645" y1="710" x2="730" y2="710" stroke="#ff6b00" stroke-width="7"/>
+
+  <!-- Tagline -->
+  <text x="400" y="765" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="19" font-weight="600" letter-spacing="5"
+        fill="#10245b">SHOP EASY. WE CARE.</text>
+</svg>
